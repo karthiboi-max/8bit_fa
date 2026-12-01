@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : full_adder_8bit
+Version: W-2024.09-SP2
+Date   : Mon Nov 30 11:17:23 2026
+****************************************
+
+Number of ports:                           28
+Number of nets:                            35
+Number of cells:                            8
+Number of combinational cells:              8
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          0
+Number of references:                       3
+
+Combinational area:                      8.17
+Buf/Inv area:                            0.00
+Noncombinational area:                   0.00
+Macro/Black Box area:                    0.00
+
+Total cell area:                         8.17
+1
